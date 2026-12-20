@@ -15,6 +15,7 @@ To write a Python program that accepts a string and removes the character at a s
 8. Print the final result.
 
 ## 💻 Program
+```
 def remove(s):
     n = int(input())
     a = ""
@@ -27,10 +28,11 @@ def remove(s):
 
 s = input()
 print(remove(s))
-
+```
 ## Output
+```
 python
 2
-
+```
 ## Result
 Thus, the Python program to remove the character at the specified index from a string was successfully executed.
