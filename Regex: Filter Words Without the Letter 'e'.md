@@ -14,6 +14,7 @@ To write a Python program that filters out and returns all elements from a list 
 5. Print the final filtered list.
 
 ## 🧾 Program
+```
 import re
 
 l1 = []
@@ -24,8 +25,10 @@ for i in items:
         l1.append(i)
 
 print(l1)
+```
 ## Output
+```
 ['goal', 'sit']
-
+```
 ## Result
 Thus, the Python program to filter words that do not contain the letter 'e' using regular expressions was successfully executed.
